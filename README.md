@@ -4,8 +4,6 @@
 
 클라우드·백엔드·데이터·AI 시스템을 코드 레벨 가드레일, 교차 검증, 자동화 테스트, 운영 관측성으로 신뢰할 수 있게 구축하는 엔지니어입니다.
 
-[kanghyoseung@gmail.com](mailto:kanghyoseung@gmail.com)
-
 ### Certifications & Language
 
 [![AWS SAA](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat)](https://www.credly.com/badges/b484318d-4b08-4531-bf8d-eac19bab4a79/public_url)
