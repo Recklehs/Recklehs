@@ -34,12 +34,13 @@
 #### [Techblog RAG](https://github.com/Recklehs/techblog-rag) — 한·영 기술 블로그 RAG & 이중 LLM-as-a-Judge 평가 체계
 - **교차 채점·편향 통제**: Claude·GPT 블라인드 교차 채점(**1,278쌍**, 1차 완전 일치 **62.4%**, 불일치 480건 중 **451건**의 GPT 관대 편향 확인), 기준 보정·합의 라운드로 미해결 비율을 **25% → 12%**로 줄이고 상·하한 민감도 분석으로 모델 순위 일관성 검증(최종 `qrels v4.4` 7,814쌍)
 - **검색 개선·의사결정 실험**: 116문항·100,407청크 대상 임베딩·청킹·벡터 DB·리랭커·`doc2query` 비교 실험 및 아키텍처 의사결정 로그(D-001~D-013) 정리, `doc2query` + 리랭커 조합의 nDCG@10 개선(**+0.017**, 95% CI `+0.006~+0.029`) 검증
+- **[GCP 멀티에이전트 배포 (techblog-rag-gcp-agent)](https://github.com/Recklehs/techblog-rag-gcp-agent)**: GCP Cloud Run 4개·Terraform·Vertex AI RAG Engine·Google ADK/MCP/A2A 기반 근거 검증기 구축(20문항 실측 근거 일치율 **`0.975 → 1.000`**, 허위 링크 **`0.000`**) 및 동일 `qrels v4.4` 평가셋으로 자체 RAG 기준선 정량 비교
 
 ### Tech Stack
 
 | 분야 | 사용 기술 |
 | :--- | :--- |
-| Cloud / Infra | AWS · Azure · OCI · Kubernetes · Terraform · ArgoCD · Docker |
+| Cloud / Infra | AWS · Azure · GCP · OCI · Kubernetes · Terraform · ArgoCD · Docker |
 | Backend | Python · FastAPI · Java · Spring Boot |
 | Data | SQL · Apache Spark · Delta Lake · Kafka · Databricks · Parquet |
 | AI / Eval | Pydantic AI · LLM Tool Calling · LLM-as-a-Judge / Eval |
